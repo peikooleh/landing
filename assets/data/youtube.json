@@ -1,8 +1,14 @@
 {
-  "updatedAt": "2026-12-06T20:40:03.432767+00:00",
+  "updatedAt": "2026-12-07T08:28:36.840703+00:00",
   "channels": {
     "uk": {
       "videos": [
+        {
+          "id": "b8_i9e-O1IQ",
+          "title": "Вивчайте дієслова з приставкою aus-: 8 практичних прикладів 🚀",
+          "published": "2026-12-07T06:00:38+00:00",
+          "thumbnail": "https://i3.ytimg.com/vi/b8_i9e-O1IQ/hqdefault.jpg"
+        },
         {
           "id": "n-oaErlaJ-Q",
           "title": "auf-: 8 німецьких дієслів з приставкою «на-», які відкривають нові можливості 🚀",
@@ -14,26 +20,20 @@
           "title": "📚 Німецькі дієслова A1 – Частина 4: форми та приклади",
           "published": "2026-12-05T16:00:28+00:00",
           "thumbnail": "https://i1.ytimg.com/vi/dO2i84ZC5SU/hqdefault.jpg"
-        },
-        {
-          "id": "DW4NKIjz1JU",
-          "title": "Auf-: 8 важливих німецьких дієслів для підйому та відкриття",
-          "published": "2026-12-05T06:00:36+00:00",
-          "thumbnail": "https://i1.ytimg.com/vi/DW4NKIjz1JU/hqdefault.jpg"
         }
       ],
       "playlists": [
         {
           "id": "PLXnwH9PiWP40",
           "title": "Німецькі префікси: як змінюється значення дієслів",
-          "thumbnail": "https://i.ytimg.com/pl_c/PLXnwH9PiWP40/studio_square_thumbnail.jpg?sqp=CK7S1tgG-oaymwEICIAKENAFSFqi85f_AwYIpJWr2AY=&rs=AOn4CLAXR_NqTP4lWuaNvcqyaWKaBrikYQ",
+          "thumbnail": "https://i.ytimg.com/pl_c/PLXnwH9PiWP40/studio_square_thumbnail.jpg?sqp=CO6j2dgG-oaymwEICIAKENAFSFqi85f_AwYIpJWr2AY=&rs=AOn4CLC6p4kBHvEZcP-aHWG8cbRVOXYIgQ",
           "videoCount": null,
           "url": "https://www.youtube.com/playlist?list=PLXnwH9PiWP40"
         },
         {
           "id": "PLHUW1puGhSUU",
           "title": "3 форми німецьких дієслів: Infinitiv, Präteritum, Perfekt з перекладом",
-          "thumbnail": "https://i.ytimg.com/pl_c/PLHUW1puGhSUU/studio_square_thumbnail.jpg?sqp=CJfS1tgG-oaymwEICIAKENAFSFqi85f_AwYIvMKs1wY=&rs=AOn4CLDuGnb9Rp0R7BnYx71tUeSNCL5v8g",
+          "thumbnail": "https://i.ytimg.com/pl_c/PLHUW1puGhSUU/studio_square_thumbnail.jpg?sqp=CNej2dgG-oaymwEICIAKENAFSFqi85f_AwYIvMKs1wY=&rs=AOn4CLAQ8vwe6VxWEevCObK52hKX-CLAoQ",
           "videoCount": null,
           "url": "https://www.youtube.com/playlist?list=PLHUW1puGhSUU"
         },
@@ -47,56 +47,56 @@
         {
           "id": "PLXMMPhiHIL-U",
           "title": "Німецька B1 : Deutsch_B1",
-          "thumbnail": "https://i.ytimg.com/pl_c/PLXMMPhiHIL-U/studio_square_thumbnail.jpg?sqp=CJS_1tgG-oaymwEICNYGEOADSFqi85f_AwYIhNKt1gY=&rs=AOn4CLDM8oNi8aAxjc8hQQxfaPOpUHc-tw",
+          "thumbnail": "https://i.ytimg.com/pl_c/PLXMMPhiHIL-U/studio_square_thumbnail.jpg?sqp=CNSQ2dgG-oaymwEICNYGEOADSFqi85f_AwYIhNKt1gY=&rs=AOn4CLBvf5cdKxvUEV4HteCVr2aIsYOnFg",
           "videoCount": null,
           "url": "https://www.youtube.com/playlist?list=PLXMMPhiHIL-U"
         },
         {
           "id": "PLWiGJJHNwCls",
           "title": "МЕГА - Підбірки",
-          "thumbnail": "https://i.ytimg.com/pl_c/PLWiGJJHNwCls/studio_square_thumbnail.jpg?sqp=CPXz1tgG-oaymwEICIAKENAFSFqi85f_AwYIlten1wY=&rs=AOn4CLA9hyy5uwvb1lAn3Vsutp-snrEAlA",
+          "thumbnail": "https://i.ytimg.com/pl_c/PLWiGJJHNwCls/studio_square_thumbnail.jpg?sqp=CLXF2dgG-oaymwEICIAKENAFSFqi85f_AwYIlten1wY=&rs=AOn4CLBJ2N2z-8XDDrO_DTgaWP0oPtlVqA",
           "videoCount": null,
           "url": "https://www.youtube.com/playlist?list=PLWiGJJHNwCls"
         },
         {
           "id": "PLP70dlLGn6Pc",
           "title": "Німецька фраза дня | Shorts",
-          "thumbnail": "https://i.ytimg.com/pl_c/PLP70dlLGn6Pc/studio_square_thumbnail.jpg?sqp=CK2H19gG-oaymwEICIAKENAFSFqi85f_AwYI0pir2AY=&rs=AOn4CLBaWUHafKplZfEwH2DApgdfRoYJWg",
+          "thumbnail": "https://i.ytimg.com/pl_c/PLP70dlLGn6Pc/studio_square_thumbnail.jpg?sqp=CO3Y2dgG-oaymwEICIAKENAFSFqi85f_AwYI0pir2AY=&rs=AOn4CLAxACCZbwBh-h36eb2CICzuIfxY6g",
           "videoCount": null,
           "url": "https://www.youtube.com/playlist?list=PLP70dlLGn6Pc"
         },
         {
           "id": "PLEoHL49v2nok",
           "title": "Німецькі слова А1 по частинах мови | DE UA",
-          "thumbnail": "https://i.ytimg.com/pl_c/PLEoHL49v2nok/studio_square_thumbnail.jpg?sqp=CJne1tgG-oaymwEICNYGEOADSFqi85f_AwYIwdmt1gY=&rs=AOn4CLC5Of92d-UzbCCQ_1IVqcsgnX7liQ",
+          "thumbnail": "https://i.ytimg.com/pl_c/PLEoHL49v2nok/studio_square_thumbnail.jpg?sqp=CNmv2dgG-oaymwEICNYGEOADSFqi85f_AwYIwdmt1gY=&rs=AOn4CLATauUmFqF5z8btv47jMcxLjDpHag",
           "videoCount": null,
           "url": "https://www.youtube.com/playlist?list=PLEoHL49v2nok"
         },
         {
           "id": "PLNclOnNYO6fc",
           "title": "Німецька мова А1 по темах: Вся лексика для початківців 🇩🇪",
-          "thumbnail": "https://i.ytimg.com/pl_c/PLNclOnNYO6fc/studio_square_thumbnail.jpg?sqp=CPb11tgG-oaymwEICNYGEOADSFqi85f_AwYIqNmt1gY=&rs=AOn4CLDnjaLJI2Ve8Uu_gZZsXBWcoAJb7A",
+          "thumbnail": "https://i.ytimg.com/pl_c/PLNclOnNYO6fc/studio_square_thumbnail.jpg?sqp=CLbH2dgG-oaymwEICNYGEOADSFqi85f_AwYIqNmt1gY=&rs=AOn4CLDb4v-mTi5JlOG3vPAOTOT0nYsmBw",
           "videoCount": null,
           "url": "https://www.youtube.com/playlist?list=PLNclOnNYO6fc"
         },
         {
           "id": "PLXCS3yNTDs9M",
           "title": "Сімейства німецьких дієслів | Deutsch Shorts",
-          "thumbnail": "https://i.ytimg.com/pl_c/PLXCS3yNTDs9M/studio_square_thumbnail.jpg?sqp=COT11tgG-oaymwEICIAKENAFSFqi85f_AwYI0ZKr2AY=&rs=AOn4CLDa6CsBEJy_u_JqYn0_RPvm_1ZrTQ",
+          "thumbnail": "https://i.ytimg.com/pl_c/PLXCS3yNTDs9M/studio_square_thumbnail.jpg?sqp=CKTH2dgG-oaymwEICIAKENAFSFqi85f_AwYI0ZKr2AY=&rs=AOn4CLAv0aSyqGmGrCq0pCbsLNT3J90pdg",
           "videoCount": null,
           "url": "https://www.youtube.com/playlist?list=PLXCS3yNTDs9M"
         },
         {
           "id": "PLLkxyBA6vBgE",
           "title": "Німецька А2 : Deutsch_A2",
-          "thumbnail": "https://i.ytimg.com/pl_c/PLLkxyBA6vBgE/studio_square_thumbnail.jpg?sqp=CLa_1tgG-oaymwEICIAKENAFSFqi85f_AwYInbi91AY=&rs=AOn4CLD1GKc5H1-cnm0xFPTMbXB5SXF1vA",
+          "thumbnail": "https://i.ytimg.com/pl_c/PLLkxyBA6vBgE/studio_square_thumbnail.jpg?sqp=CPaQ2dgG-oaymwEICIAKENAFSFqi85f_AwYInbi91AY=&rs=AOn4CLB9-pOCsxI94lrknVMRv5vLqO_vBQ",
           "videoCount": null,
           "url": "https://www.youtube.com/playlist?list=PLLkxyBA6vBgE"
         },
         {
           "id": "PLCgV7MELMub4",
           "title": "Німецька A1 : Deutsch_A1",
-          "thumbnail": "https://i.ytimg.com/pl_c/PLCgV7MELMub4/studio_square_thumbnail.jpg?sqp=CPr81tgG-oaymwEICIAKENAFSFqi85f_AwYIvLm91AY=&rs=AOn4CLBeQElvLI6FlY5WV29ntflLOrIP9g",
+          "thumbnail": "https://i.ytimg.com/pl_c/PLCgV7MELMub4/studio_square_thumbnail.jpg?sqp=CLrO2dgG-oaymwEICIAKENAFSFqi85f_AwYIvLm91AY=&rs=AOn4CLBDhlUfsg0E2vCF2pDPHOJF1O9G-g",
           "videoCount": null,
           "url": "https://www.youtube.com/playlist?list=PLCgV7MELMub4"
         }
@@ -104,6 +104,12 @@
     },
     "ru": {
       "videos": [
+        {
+          "id": "LXo4fyh3U18",
+          "title": "Приставка auf‑: глаголы «открывать», «прекращать», «записывать» и другие",
+          "published": "2026-12-07T06:00:24+00:00",
+          "thumbnail": "https://i1.ytimg.com/vi/LXo4fyh3U18/hqdefault.jpg"
+        },
         {
           "id": "WiY5MccDsSE",
           "title": "Приставка auf-: 8 полезных глаголов с переводом 🌟",
@@ -115,82 +121,76 @@
           "title": "Verben Formen A1 – Teil 4: 30 базовых глаголов с инфинитивом, Präteritum и Partizip II",
           "published": "2026-12-05T16:00:00+00:00",
           "thumbnail": "https://i2.ytimg.com/vi/Qn8Dzw1uHvU/hqdefault.jpg"
-        },
-        {
-          "id": "IJoC5tlvUVU",
-          "title": "AN- приставка: как использовать глаголы с при‑началом 🚀",
-          "published": "2026-12-05T06:00:28+00:00",
-          "thumbnail": "https://i2.ytimg.com/vi/IJoC5tlvUVU/hqdefault.jpg"
         }
       ],
       "playlists": [
         {
           "id": "PLHgd1iQpG9lY",
           "title": "Немецкие приставки: как меняется значение глаголов 🇩🇪",
-          "thumbnail": "https://i.ytimg.com/pl_c/PLHgd1iQpG9lY/studio_square_thumbnail.jpg?sqp=CKjU1tgG-oaymwEICIAKENAFSFqi85f_AwYI7pWx2AY=&rs=AOn4CLAQn3cJmklEyD0dcAbqZZB9gDbK8Q",
+          "thumbnail": "https://i.ytimg.com/pl_c/PLHgd1iQpG9lY/studio_square_thumbnail.jpg?sqp=COil2dgG-oaymwEICIAKENAFSFqi85f_AwYI7pWx2AY=&rs=AOn4CLA9kKbxURGSBIC3mw16SUCsPD64kw",
           "videoCount": null,
           "url": "https://www.youtube.com/playlist?list=PLHgd1iQpG9lY"
         },
         {
           "id": "PLdBXrqni-iEs",
           "title": "Учим 3 формы легко: Präsens, Präteritum, Perfekt",
-          "thumbnail": "https://i.ytimg.com/pl_c/PLdBXrqni-iEs/studio_square_thumbnail.jpg?sqp=CJvW1tgG-oaymwEICIAKENAFSFqi85f_AwYIhLSs1wY=&rs=AOn4CLA-k-dCYOJLfMyH-zgBNJcGknzmWg",
+          "thumbnail": "https://i.ytimg.com/pl_c/PLdBXrqni-iEs/studio_square_thumbnail.jpg?sqp=CNun2dgG-oaymwEICIAKENAFSFqi85f_AwYIhLSs1wY=&rs=AOn4CLAXEVliu8MRk1nyGksbHAaiSqyKrg",
           "videoCount": null,
           "url": "https://www.youtube.com/playlist?list=PLdBXrqni-iEs"
         },
         {
           "id": "PLGlYDW9x5LS0",
           "title": "Немецкий B1 : Deutsch_B1",
-          "thumbnail": "https://i.ytimg.com/pl_c/PLGlYDW9x5LS0/studio_square_thumbnail.jpg?sqp=CMHA1tgG-oaymwEICNYGEOADSFqi85f_AwYIys2t1gY=&rs=AOn4CLATBrM76UP6tgQxelPiapJhvBY3rw",
+          "thumbnail": "https://i.ytimg.com/pl_c/PLGlYDW9x5LS0/studio_square_thumbnail.jpg?sqp=CIGS2dgG-oaymwEICNYGEOADSFqi85f_AwYIys2t1gY=&rs=AOn4CLDgCkogsePqeaknzPM61J4ZI8Kf6Q",
           "videoCount": null,
           "url": "https://www.youtube.com/playlist?list=PLGlYDW9x5LS0"
         },
         {
           "id": "PLVxrV_zhRE1c",
           "title": "Мега-Подборки",
-          "thumbnail": "https://i.ytimg.com/pl_c/PLVxrV_zhRE1c/studio_square_thumbnail.jpg?sqp=COnz1tgG-oaymwEICIAKENAFSFqi85f_AwYIpdCn1wY=&rs=AOn4CLC-pp4JpOyPstcYlWEQh32mLbwfcA",
+          "thumbnail": "https://i.ytimg.com/pl_c/PLVxrV_zhRE1c/studio_square_thumbnail.jpg?sqp=CKnF2dgG-oaymwEICIAKENAFSFqi85f_AwYIpdCn1wY=&rs=AOn4CLBkdEuc8LbIRiJYwuCriPOuLqPJOQ",
           "videoCount": null,
           "url": "https://www.youtube.com/playlist?list=PLVxrV_zhRE1c"
         },
         {
           "id": "PLUbabmlB5G-c",
           "title": "Немецкая фраза дня | Shorts",
-          "thumbnail": "https://i.ytimg.com/pl_c/PLUbabmlB5G-c/studio_square_thumbnail.jpg?sqp=CIvd1tgG-oaymwEICIAKENAFSFqi85f_AwYIzIax2AY=&rs=AOn4CLA_WnnBV2zYQ1g-HaTOkEV7TB2r6g",
+          "thumbnail": "https://i.ytimg.com/pl_c/PLUbabmlB5G-c/studio_square_thumbnail.jpg?sqp=CMuu2dgG-oaymwEICIAKENAFSFqi85f_AwYIzIax2AY=&rs=AOn4CLBbSaBgRSVSYYFpHHopHLJ49BE0Bg",
           "videoCount": null,
           "url": "https://www.youtube.com/playlist?list=PLUbabmlB5G-c"
         },
         {
           "id": "PLNDCUhM4F0h8",
           "title": "Семейства немецких глаголов | Deutsch Shorts",
-          "thumbnail": "https://i.ytimg.com/pl_c/PLNDCUhM4F0h8/studio_square_thumbnail.jpg?sqp=CMXN1tgG-oaymwEICIAKENAFSFqi85f_AwYIhIix2AY=&rs=AOn4CLDcIQ40-0NK0MpLQkc37SQenARCbA",
+          "thumbnail": "https://i.ytimg.com/pl_c/PLNDCUhM4F0h8/studio_square_thumbnail.jpg?sqp=CIWf2dgG-oaymwEICIAKENAFSFqi85f_AwYIhIix2AY=&rs=AOn4CLDuNxwMueVZsjyKa29AAqZQJLO3fg",
           "videoCount": null,
           "url": "https://www.youtube.com/playlist?list=PLNDCUhM4F0h8"
         },
         {
           "id": "PLLC3q2I8iUhk",
           "title": "Немецкий A1 | Слова по частям речи DE",
-          "thumbnail": "https://i.ytimg.com/pl_c/PLLC3q2I8iUhk/studio_square_thumbnail.jpg?sqp=CIDs1tgG-oaymwEICIAKENAFSFqi85f_AwYI58K61AY=&rs=AOn4CLCJsoLTJayRzGjiry-UwSWgNzdoOw",
+          "thumbnail": "https://i.ytimg.com/pl_c/PLLC3q2I8iUhk/studio_square_thumbnail.jpg?sqp=CMC92dgG-oaymwEICIAKENAFSFqi85f_AwYI58K61AY=&rs=AOn4CLAMakgjpb7qXch8VCW4_4QLtR2ruA",
           "videoCount": null,
           "url": "https://www.youtube.com/playlist?list=PLLC3q2I8iUhk"
         },
         {
           "id": "PLYU_y1ToHQ5g",
           "title": "Немецкий A1 | Слова по темам DE",
-          "thumbnail": "https://i.ytimg.com/pl_c/PLYU_y1ToHQ5g/studio_square_thumbnail.jpg?sqp=CPbD1tgG-oaymwEICIAKENAFSFqi85f_AwYIk8O61AY=&rs=AOn4CLCRgcchBj2cFn2aFscXZAiglha6fA",
+          "thumbnail": "https://i.ytimg.com/pl_c/PLYU_y1ToHQ5g/studio_square_thumbnail.jpg?sqp=CLaV2dgG-oaymwEICIAKENAFSFqi85f_AwYIk8O61AY=&rs=AOn4CLDcRxwhVxwfiUmj1PwDtaDjaYailg",
           "videoCount": null,
           "url": "https://www.youtube.com/playlist?list=PLYU_y1ToHQ5g"
         },
         {
           "id": "PLTRc0OtgN_-0",
           "title": "Немецкий A2 : Deutsch_A2",
-          "thumbnail": "https://i.ytimg.com/pl_c/PLTRc0OtgN_-0/studio_square_thumbnail.jpg?sqp=CLPy1tgG-oaymwEICIAKENAFSFqi85f_AwYI8pa71AY=&rs=AOn4CLBRd-MAUGFhxmav3lNEXCSk9PUTtA",
+          "thumbnail": "https://i.ytimg.com/pl_c/PLTRc0OtgN_-0/studio_square_thumbnail.jpg?sqp=CPPD2dgG-oaymwEICIAKENAFSFqi85f_AwYI8pa71AY=&rs=AOn4CLBbFp93Oz800eBZSChnEAmV_6X4gg",
           "videoCount": null,
           "url": "https://www.youtube.com/playlist?list=PLTRc0OtgN_-0"
         },
         {
           "id": "PLFmrYe5tv-xo",
           "title": "Немецкий A1 : Deutsch_A1",
-          "thumbnail": "https://i.ytimg.com/pl_c/PLFmrYe5tv-xo/studio_square_thumbnail.jpg?sqp=CO3i1tgG-oaymwEICIAKENAFSFqi85f_AwYIhcW61AY=&rs=AOn4CLBhdaUAxNQ7esWsDxaHXfYFpEXlWg",
+          "thumbnail": "https://i.ytimg.com/pl_c/PLFmrYe5tv-xo/studio_square_thumbnail.jpg?sqp=CK202dgG-oaymwEICIAKENAFSFqi85f_AwYIhcW61AY=&rs=AOn4CLD9qJ7tS9XLADeGseRg-5M7HG2Urw",
           "videoCount": null,
           "url": "https://www.youtube.com/playlist?list=PLFmrYe5tv-xo"
         }
